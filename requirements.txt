@@ -1,0 +1,9 @@
+nltk
+json
+pickle
+numpy
+tensorflow
+keras
+random
+matplotlib
+flask

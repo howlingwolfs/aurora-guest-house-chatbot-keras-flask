@@ -1,0 +1,43 @@
+{"intents": [
+        {"tag": "greeting",
+         "patterns": ["Hi there", "How are you", "Is anyone there?","Hey","Hola", "Hello", "Good day"],
+         "responses": ["Hello Welcome to Aurora Guest House", "Good to see you Welcome to Aurora Guest House", "Hi there Welcome to Aurora Guest House, how can I help?"],
+         "context": [""]
+        },
+        {"tag": "goodbye",
+         "patterns": ["Bye", "See you later", "Goodbye", "Nice chatting to you, bye", "Till next time", "Ok bye"],
+         "responses": ["See you!", "Have a nice day", "Bye! Come back again soon."],
+         "context": [""]
+        },
+        {"tag": "thanks",
+         "patterns": ["Thanks", "Thank you", "That's helpful", "Awesome, thanks", "Thanks for helping me"],
+         "responses": ["Happy to help!", "Any time!", "My pleasure"],
+         "context": [""]
+        },
+        {"tag": "noanswer",
+         "patterns": [],
+         "responses": ["Sorry, can't understand you", "Please give me more info", "Not sure I understand"],
+         "context": [""]
+        },
+        {"tag": "options",
+         "patterns": ["How you could help me?", "What you can do?", "What help you provide?", "How you can be helpful?", "What support is offered"],
+         "responses": ["I tell if rooms are available for booking or stay"],
+         "context": [""]
+        },
+        {"tag": "booking",
+         "patterns": ["I need to make a booking for tomorrow", "Rooms available?", "I need a room for 2 days", "We are 3 people are rooms available", "Visiting with family, need to book rooms", "Room available for booking?", "4 people need room asap", "Urgently need room for 6 people.", "Booking available?"],
+         "responses": ["Please go to this like for booking LINK:(link or open module for booking)"],
+         "context": ["booking_list"]
+        },
+        {"tag": "prices",
+         "patterns": ["Price list?", "What are the prices of the rooms", "Can you please send me prices?", "Price?", "Prices?", "How much for the rooms?", "How much for the room?", "Rooms cost?"],
+         "responses": ["Twin Single Beds: Rs 3,500/-\nDouble Bed Room: Rs 3,500/-\nTriple Single Beds: Rs 4,500/-\nLuxurious Full Suite: Rs 8,000/- (Includes double bed, sitting area & kitchen) "],
+         "context": ["price_list"]
+        },
+        {"tag": "location",
+         "patterns": ["Address?", "Location?", "What is the location of your guest house?", "Can you send me the location?", "Send location", "send address please"],
+         "responses": ["Address: House 00, Street 0000, Main Double Road, Z-00/0, CityName\nPhone: 0XXX-0XXXXX | (0XX)XXXXXXXX\n Google Map Link: LINK"],
+         "context": [""]
+		}
+   ]
+}
